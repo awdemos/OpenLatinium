@@ -5,5 +5,5 @@ munus main() {
     i: integer = legerei("Enter an integer: ")
     s: filum = legeres("Enter a filum: ")
 
-    imprimo("You entered: ", f, ", ", i, ", ", s)
+    imprimo("You entered: ", f, ",\n", i, ",\n", s)
 }
